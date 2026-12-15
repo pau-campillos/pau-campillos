@@ -1,21 +1,19 @@
-# ¡Hola! Soy Pau Campillos
+### Hi, I'm Pau Campillos 👋
 
-**Estudiante de 3º de Ingeniería Informática** con experiencia práctica en el desarrollo de software y la implementación de algoritmos complejos. Mi perfil se centra en la eficiencia del código y la resolución de problemas lógicos a través de la programación estructurada y orientada a objetos.
+Final-year **Computer Engineering student at UPC** (8.0/10 GPA) with 8 months of hands-on experience as a **Software Engineering Intern at Cuatrecasas**. I focus on backend development, data engineering, and building reliable, well-structured software systems.
 
-## Mi Stack Tecnológico
-- **Lenguajes principales:** Java, C++, HTML/CSS, Python
-- **Herramientas & Entornos:** Git, GitHub, NetBeans, React, Visual Studio
+#### 🛠 Tech Stack
+* **Languages:** Python, C#, SQL, C++, Java, JavaScript/TypeScript, HTML/CSS
+* **Frameworks & Data:** .NET, React, SQL Server, pandas, scikit-learn, OutSystems
+* **Cloud, Ops & Tools:** Git, GitHub, Linux (Debian/Ubuntu/Kali), AWS, MCP (AI Agents), JIRA
 
-## Proyectos Destacados (Mis "Greatest Hits")
-Durante la carrera he trabajado con estructuras de datos, heurísticas, lógica de bots, bases de datos entre muchas otras cosas. Aquí tienes un resumen de lo que sé hacer:
+#### 🚀 Featured Projects
+* **📱 [Offline-First Task Manager](https://github.com/pau-campillos/Gestion-tascas-offline-first)** — Task management application engineered with an offline-first architecture, local data persistence, and state synchronization.
+* **🤖 [Competitive Game Bots (Oust & Connect 4)](https://github.com/pau-campillos/BOT-OUST-PROP-NetBeans)** (`Java`) — Autonomous game-playing agents built with Minimax search and alpha-beta pruning (**2nd place out of 20 teams**).
+* **✈️ [AirPlanner](https://github.com/Cano-3/AirPlanner)** (`C++`) — Collaborative flight-routing application developed using Git workflows (30+ commits and multi-branch pull requests).
+* **🥗 [Cal Blay Menu Recommender (PTIN)](https://github.com/PTIN-Projecte)** (`C++`, `Java`, `React`) — Full-stack optimization system designed to recommend cost-efficient menus tailored to customer preferences.
+*(Add your Data Mining & Information Retrieval repositories here once uploaded)*
 
-* ✈️ [**AirPlanner**] `C++` (https://github.com/Cano-3/AirPlanner): Trabajo colaborativo con integración de código. +30 commits y múltiples Pull Requests gestionadas en equipo.
-* 🤖 [**BOT-OUST-PROP**] `Java` `HTML` (https://github.com/pau-campillos/BOT-OUST-PROP-NetBeans) : Desarrollo de lógica de juego basada en HTML e implementación de bots estructurados en Java.
-* 🤖 [**BOT-conecta4-PROP**] `Java` `HTML` (https://github.com/pau-campillos/conecta4-Bot-PROP-netBeans) : Desarrollo de lógica de juego basada en HTML e implementación de bots estructurados en Java.
-* 🧩 [**Heurística Laberinto**] `Java` `HTML` (https://github.com/pau-campillos/Heuristica-Laberinto-PROP-netBeans): Aplicación de algoritmos de búsqueda y pathfinding para la resolución de laberintos.
-* 💻 [**Proyecto ESIN**] `C++` (https://github.com/pau-campillos/Proyecto-ESIN-terminal_contenedores): Diseño e implementación de estructuras de datos avanzadas y gestión de memoria en C++.
-* 🥗 [**Proyecto PTIN - Cal Blay**] `C++` `Java` `JavaScript` `React` (https://github.com/PTIN-Projecte): Diseño e implementación frontend y backend para un programa que te recomiende el mejor menu para contentar al cliente y ahorrar costes.
-  
----
-
-📫 **¿Conectamos?** Puedes encontrarme en [LinkedIn](https://www.linkedin.com/in/pau-campillos/) o escribirme directamente a paucampillos@gmail.com
+#### 📫 Connect with me
+* **LinkedIn:** [linkedin.com/in/pau-campillos](https://www.linkedin.com/in/pau-campillos)
+* **Email:** paucampillos@gmail.com
