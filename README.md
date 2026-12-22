@@ -12,7 +12,7 @@ Final-year **Computer Engineering student at UPC** (8.0/10 GPA) with 8 months of
 * **🤖 [Competitive Game Bots (Oust & Connect 4)](https://github.com/pau-campillos/BOT-OUST-PROP-NetBeans)** (`Java`) — Autonomous game-playing agents built with Minimax search and alpha-beta pruning (**2nd place out of 20 teams**).
 * **✈️ [AirPlanner](https://github.com/Cano-3/AirPlanner)** (`C++`) — Collaborative flight-routing application developed using Git workflows (30+ commits and multi-branch pull requests).
 * **🥗 [Cal Blay Menu Recommender (PTIN)](https://github.com/PTIN-Projecte)** (`C++`, `Java`, `React`) — Full-stack optimization system designed to recommend cost-efficient menus tailored to customer preferences.
-*(Add your Data Mining & Information Retrieval repositories here once uploaded)*
+* **🩺 [Diabetes Readmission Prediction](https://github.com/pau-campillos/diabetes-hospital-readmission-prediction)** (`Python`, `scikit-learn`, `XGBoost`, `PyTorch`) — Machine learning pipeline to predict 30-day hospital readmission (101,766 admissions). Leakage-free preprocessing and a comparison of 14 models with stratified cross-validation and McNemar's test.
 
 #### 📫 Connect with me
 * **LinkedIn:** [linkedin.com/in/pau-campillos](https://www.linkedin.com/in/pau-campillos)
