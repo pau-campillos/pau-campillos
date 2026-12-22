@@ -1,6 +1,6 @@
 ### Hi, I'm Pau Campillos 👋
 
-Final-year **Computer Engineering student at UPC** (8.0/10 GPA) with 8 months of hands-on experience as a **Software Engineering Intern at Cuatrecasas**. I focus on backend development, data engineering, and building reliable, well-structured software systems.
+Final-year **Computer Engineering student at UPC** (8.0/10 GPA) with 8 months of hands-on experience as a **Software Engineering Intern at Cuatrecasas**. I focus on backend development, data engineering, and machine learning, building reliable, well-structured software systems.
 
 #### 🛠 Tech Stack
 * **Languages:** Python, C#, SQL, C++, Java, JavaScript/TypeScript, HTML/CSS
