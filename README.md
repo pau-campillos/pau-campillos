@@ -4,7 +4,7 @@ Final-year **Computer Engineering student at UPC** (8.0/10 GPA) with 8 months of
 
 #### 🛠 Tech Stack
 * **Languages:** Python, C#, SQL, C++, Java, JavaScript/TypeScript, HTML/CSS
-* **Frameworks & Data:** .NET, React, SQL Server, pandas, scikit-learn, OutSystems
+* **Frameworks & Data:** .NET, React, SQL Server, pandas, scikit-learn, PyTorch, OutSystems
 * **Cloud, Ops & Tools:** Git, GitHub, Linux (Debian/Ubuntu/Kali), AWS, MCP (AI Agents), JIRA
 
 #### 🚀 Featured Projects
